@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://porfolio-ochre-six-81.vercel.app/">
+<a href="https://ayeshqureshi.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg">
@@ -10,7 +10,7 @@
 
 [Gatekeeper](https://github.com/ayeshowcode/Gatekeeper) · [RedHanded](https://github.com/ayeshowcode/RedHanded) · [LoopAI](https://github.com/ayeshowcode/LoopAI) · [AutoStartup](https://github.com/ayeshowcode/AutoStartup) ([live](https://auto-startup.vercel.app))
 
-[portfolio](https://porfolio-ochre-six-81.vercel.app/) · [email](mailto:m.ayesh904@gmail.com) · [linkedin](https://linkedin.com/in/ayesh-qureshi) · [x](https://x.com/Ayesh180) · [all repos](https://github.com/ayeshowcode?tab=repositories)
+[portfolio](https://ayeshqureshi.com/) · [email](mailto:ayesh@ayeshqureshi.com) · [linkedin](https://linkedin.com/in/ayesh-qureshi) · [x](https://x.com/Ayesh180) · [all repos](https://github.com/ayeshowcode?tab=repositories)
 
 <a href="https://git.io/streak-stats"><img alt="GitHub streak" src="https://streak-stats.demolab.com?user=ayeshowcode&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"></a>
 

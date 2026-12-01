@@ -21,8 +21,8 @@ ABOUT = [
     ("now", "Gatekeeper, a RAG agent that cannot regress"),
 ]
 CONTACT = [
-    ("web", "porfolio-ochre-six-81.vercel.app"),
-    ("mail", "m.ayesh904@gmail.com"),
+    ("web", "ayeshqureshi.com"),
+    ("mail", "ayesh@ayeshqureshi.com"),
     ("x", "@Ayesh180"),
 ]
 # Repo name -> one-line description shown in the projects table.
